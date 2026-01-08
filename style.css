@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#FFFFFF ;
+}
+
+
+
+
+
+
+
+
+/* header section css code */
+nav{
+    justify-content: center;
+}
+
+#navigation-bar{
+    height: 92px;
+    width: 1600px;
+    justify-content:space-between ;
+    padding:15px 120px ;
+    display: flex ;
+    /* border: 1px solid black; */
+    align-items: center;
+    margin: 0 auto;
+    gap: 345px;
+    
+}
+
+#navigation-bar .logo{
+    height: 60px;
+    width: 140px;
+}
+
+#navigation-bar .menu ul{
+    /* height: 24px;
+    width: 367px; */
+    list-style: none;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    gap: 32px;
+
+}
+#navigation-bar .menu ul a{
+    text-decoration: none;
+    color: #000000;
+    
+}
+
+#navigation-bar .menu ul a:hover{
+    font-size: 20px;
+    
+}
+
+#navigation-bar button{
+    border: none;
+    background-color:#30B868;
+    border-radius:10px;
+    font-size:16px;
+    color: #FFFFFF;
+    padding: 12px 16px;
+    
+}
+
+#navigation-bar button:hover{
+    cursor: pointer;
+    background-color: #16a34a;
+    box-shadow: 0 10px 25px rgb(22, 163, 74,0.35);
+}
+
+
+
+
+
+
+
+
+
+/* main section css code */
+
+
+
+
+
+
+
+
+/* footer section css code */
