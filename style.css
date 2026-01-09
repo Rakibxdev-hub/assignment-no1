@@ -16,7 +16,11 @@ body{
 
 /* header section css code */
 nav{
+
     /* justify-content: center; */
+
+    justify-content: center;
+
 }
 
 #navigation-bar{
@@ -73,6 +77,7 @@ nav{
     background-color: #16a34a;
     box-shadow: 0 10px 25px rgb(22, 163, 74,0.35);
 }
+
 /* header-container */
 #header-container{
     height: 674px;
@@ -247,9 +252,6 @@ box-sizing: border-box;
 border: 1px solid rgba(255, 255, 255, 1);
 border-radius: 4px;
 }
-
-
-
 
 .header-contant .button .button02 img{
     height:20px ;
@@ -439,6 +441,14 @@ border-radius: 4px;
 
 
 
+
+
+
+
+
+
+
+/* main section css code */
 
 
 
