@@ -1,0 +1,451 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#FFFFFF ;
+}
+
+
+
+
+
+
+
+
+/* header section css code */
+nav{
+    /* justify-content: center; */
+}
+
+#navigation-bar{
+    height: 92px;
+    width: 1600px;
+    justify-content:space-between ;
+    padding:15px 120px ;
+    display: flex ;
+    /* border: 1px solid black; */
+    align-items: center;
+    margin: 0 auto;
+    gap: 345px;
+    
+}
+
+#navigation-bar .logo{
+    height: 60px;
+    width: 140px;
+}
+
+#navigation-bar .menu ul{
+    /* height: 24px;
+    width: 367px; */
+    list-style: none;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    gap: 32px;
+
+}
+#navigation-bar .menu ul a{
+    text-decoration: none;
+    color: #000000;
+    
+}
+
+#navigation-bar .menu ul a:hover{
+    font-size: 20px;
+    
+}
+
+#navigation-bar button{
+    border: none;
+    background-color:#30B868;
+    border-radius:10px;
+    font-size:16px;
+    color: #FFFFFF;
+    padding: 12px 16px;
+    
+}
+
+#navigation-bar button:hover{
+    cursor: pointer;
+    background-color: #16a34a;
+    box-shadow: 0 10px 25px rgb(22, 163, 74,0.35);
+}
+/* header-container */
+#header-container{
+    height: 674px;
+    width: 1600px;
+    border: 1px solid #ffffff;
+    /* display: flex;
+    align-items: center; */
+    justify-content: center;
+    /* padding: px 120px 134px 120px; */
+    margin: 0 auto;
+}
+#header-container{
+    background-image: url('./B13-A01-Knowledge-Vault/assets/hero-bg.png');
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    
+}
+
+
+#header-container .header-contant{
+    height: 379px;
+    width: 1360px;
+    text-align: center;
+    justify-content: center;
+    /* border: 1px solid orange; */
+    margin: 70px 120px 134px 120px ;
+}
+
+
+.circle-cnt .grand-parent{
+    width: 18px; 
+    height:18px ;
+    border-radius: 50%;
+    /* background: var(--#30B868, rgba(70, 145, 101, 1)); */
+    background-color: #d4ded9;
+    padding: 2.8px;
+    
+    
+}
+.circle-cnt .parent{
+    width:12px; 
+    height:12px ;
+    border-radius: 50%;
+    /* background: var(--#30B868, rgba(70, 145, 101, 1)); */
+    background-color: #9ec2b0;
+    padding: 3px;
+    
+
+    
+   
+}
+.circle-cnt .parent .child{
+    width: 6px; 
+    height:6px ;
+    border-radius: 50%;
+    /* background: var(--#30B868, rgba(70, 145, 101, 1)); */
+    background-color: #30B868;
+    
+    
+    
+}
+.header-contant .head-text{
+    width: 229px;
+    height: 35px;
+    border: 1px solid #FFFFFF;
+    border-radius: 1000px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    gap: 6px;
+    background-color: #FFFFFF;
+    padding: 8px 12px 8px 12px;
+}
+.header-contant .head-text:hover{
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(104, 150, 121, 0.35);
+}
+.header-contant .head-text ,text{
+    color: #30B868;
+    font-family: Inter;
+    font-style: Medium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 19px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.paragrap .p1{
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 84px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+.paragrap .p2{
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 84px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    color: #30B868;
+}
+.paragrap .p3{
+    color: rgba(255, 255, 255, 1);
+    font-family: Inter;
+    font-style: Regular;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.header-contant .button{
+    width: 465px;
+    height: 52px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 32px;
+    gap: 16px;
+
+}
+.header-contant .button01:hover{
+    cursor: pointer;
+    background-color: #16a34a;
+    box-shadow: 0 10px 25px rgb(22, 163, 74,0.35);
+}
+.header-contant .button02:hover{
+    cursor: pointer;
+    
+    box-shadow: 0 10px 25px rgba(104, 150, 121, 0.35);
+}
+
+.header-contant .button .button01{
+    width: 251px;
+    height: 52px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px 12px 16px;
+    width: 251px;
+    border-radius: 4px;
+    background-color: #30B868;
+}
+.header-contant .button .button02{
+    
+width: 198px;
+height: 52px;
+color: #FFFFFF;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 10px;
+padding: 12px 16px 12px 16px;
+
+box-sizing: border-box;
+border: 1px solid rgba(255, 255, 255, 1);
+border-radius: 4px;
+}
+
+
+
+
+.header-contant .button .button02 img{
+    height:20px ;
+    width:20px ;
+}
+
+/* main section css code */
+#card-section{
+    width: 1600px;
+    height: 448px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 44;
+    padding: 120px;
+    /* border: 1px solid black; */
+    margin: 0 auto;
+}
+#card-section .car-container .card-text{
+
+    width: 1360px;
+    height: 153px;
+    /* border: 1px solid blueviolet; */
+    
+    
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+    text-align: center;
+
+
+}
+
+#card-section .car-container .card-text .p1{
+    margin-top: 44px;
+    color:  rgba(0, 25, 49, 1);
+
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+#card-section .car-container .card-text .p2{
+    color:  rgb(109, 116, 122);
+    margin-top: 14px;
+    margin-bottom: 44px;
+    font-family: Inter;
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#card-section .car-container .card{
+    
+    width: 1360px;
+    height: 300px;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+
+
+}
+
+#card-section .car-container .card .card01{
+
+    width: 322px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16;
+    padding: 24px;
+
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+
+
+}
+#card-section .car-container .card .card02{
+
+    width: 322px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16;
+    padding: 24px;
+
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+
+
+}
+#card-section .car-container .card .card03{
+
+    width: 322px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16;
+    padding: 24px;
+
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+
+
+}
+#card-section .car-container .card .card04{
+
+    width: 322px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16;
+    padding: 24px;
+
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 1);
+
+
+}
+
+#card-section .car-container .card img{
+     height: 60px;
+     width: 60px;
+    border-radius: 50%;
+    background-color:rgba(249, 85, 85, 1);
+}
+#card-section .car-container .aa{
+    color: rgba(0, 25, 49, 1);
+    margin-top: 16px;
+    margin-bottom: 16px;
+    font-family: Inter;
+    font-style: Semi Bold;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+#card-section .car-container .bb{
+    color: rgba(98, 115, 130, 1);
+
+    font-family: Inter;
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer section css code */
