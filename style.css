@@ -434,28 +434,232 @@ border-radius: 4px;
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* main section css code */
+#solution-container{
+    width: 1600px;
+    height: 840px;
+    /* border: 1px solid tomato; */
+    
+    margin:  auto;
+    margin-top: 180px;
+}
+#solution-container .content{
+   
+    width: 1360px;
+    height: 600px;
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 60px;
+    margin: 120px 120px 120px 120px;
 
 
 
+}
 
 
+#solution-container .content .image img{
+    height: 600px;
+    width: 600px;
+    border-radius: 15px;
+}
+#solution-container .content .peragraph{
+   
+    width: 700px;
+    height: 396px;
 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+
+
+}
+
+#solution-container .content .peragraph .p1{
+    color:  rgba(70, 145, 101, 1);
+
+    font-family: Inter;
+    font-style: Medium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: uppercase;
+}
+#solution-container .content .peragraph .p2{
+    color:  rgba(0, 25, 49, 1);
+
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+#solution-container .content .peragraph .p3{
+        color: rgba(98, 115, 130, 1);
+
+        font-family: Inter;
+        font-style: Regular;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0%;
+        text-align: left;
+
+}
+#solution-container .content .peragraph .info p{
+    color: rgba(0, 25, 49, 1);
+
+    font-family: Inter;
+    font-style: Medium;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-left: 6px;
+}
+#solution-container .content .peragraph .info{
+    
+    width: 700px;
+    height: 128px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+
+
+}
+#solution-container .content .peragraph .aa{
+    display: flex;
+}
+#solution-container .content .peragraph .bb{
+    display: flex;
+}
+#solution-container .content .peragraph .cc{
+    display: flex;
+}
+#solution-container .content .peragraph .dd{
+    display: flex;
+}
+
+#last-container{
+    
+    width: 1360px;
+    height: 384px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24px;
+    padding: 80px 40px 80px 40px;
+    /* border: 1px solid salmon; */
+    background-color: #f4fef8;
+    margin: 0 auto;
+
+}
+
+#last-container .content{
+  
+    width: 1360px;
+    height: 384px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24px;
+    padding: 80px 40px 80px 40px;
+
+
+}
+
+#last-container .content .text .p1{
+    color:  rgba(0, 25, 49, 1);
+
+    font-family: Inter;
+    font-style: Bold;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+#last-container .content .text .p2{
+    color: rgba(98, 115, 130, 1);
+
+    font-family: Inter;
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#last-container .content .text-btn{
+    
+    width: 194px;
+    height: 52px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px 12px 16px;
+    background-color: #30B868;
+    border-radius: 15px;
+
+
+}
+#last-container .content .text-btn:hover{
+    cursor: pointer;
+
+}
+#last-container .content .text01 .p3{
+    color: rgba(98, 115, 130, 1);
+
+    font-family: Inter;
+    font-style: Regular;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 80px;
+}
 
 
 
 /* footer section css code */
+
+#footer-container {
+    width: 100%;
+    height: 348px;
+    background-color: #001931;
+    padding: 120px 12px 60px 120px;
+    margin-top: 60px;
+    
+}
+#footer-container .content{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+
+
+
+
